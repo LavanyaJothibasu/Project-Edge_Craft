@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EdgeCraft</title>
+
+  <!-- Bootstrap CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Bootstrap Icons CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+  <!-- Google Fonts - Roboto -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet" />
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+    <!-- Navbar Start -->
+  <nav class="navbar navbar-expand-lg bg-white shadow-sm">
+    <div class="container">
+      <!-- Logo and Brand -->
+      <a class="navbar-brand d-flex align-items-center" href="#">
+        <img src="Images/logo.png" alt="Logo" class="logo-img me-2" />
+        <span class="brand-text">EdgeCraft</span>
+      </a>
+
+      <!-- Toggler -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Nav Items and Search -->
+      <div class="collapse navbar-collapse" id="navbarContent">
+        <!-- Nav Links -->
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0 ms-3">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="kitchen.html">Shop</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="About Us.html">About us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="Contact.html">Contact</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="Gallery.html">Gallery</a>
+          </li>
+        </ul>
+
+        <!-- Search Bar -->
+        <form class="d-flex me-3" role="search">
+          <input class="form-control search-input rounded-start" type="search" placeholder="Search Here..." aria-label="Search">
+          <button class="btn search-btn rounded-end" type="submit">
+            <i class="bi bi-search"></i>
+          </button>
+        </form>
+
+        <!-- Icons -->
+        <div class="d-flex align-items-center gap-3">
+          <a href="Cart.html"><i class="bi bi-cart3 fs-5 text-dark"></i></a>
+          <a href="#"><i class="bi bi-person-circle fs-5 text-dark"></i></a>
+        </div>
+      </div>
+    </div>
+  </nav>
+  <!-- Navbar End -->
+
+<div class="container text-center my-4">
+  <img src="Images/istockphoto-1001117952-612x612.jpg" alt="Banner" class="img-fluid rounded" 
+  style="height: 400px; width: 100%; object-fit: cover; border-radius: 10px;">
+<br><br>
+  <p class="fw-semibold">"craft your space with pieces as unique as you - custom furniture made to fit your style, space, and story."</p>
+</div>
+
+<div class="container mt-4">
+    <h5 class="text-center fw-bold">Dining Hall</h5>
+    <div class="row mt-4">
+      <!-- Sidebar -->
+      <div class="col-12 col-md-3 mb-3">
+    <div class="sidebar">
+      <div class="category-title">Categories</div>
+        <ul class="category-list">
+            <li><a href="kitchen.html">Kitchen</a></li>
+            <li><a href="bedroom.html">Bedroom</a></li>
+            <li><a href="living.html">Living</a></li>
+            <li><a href="dining.html">Dining</a></li>
+            <li><a href="office.html">Office</a></li>
+        </ul>
+    </div>
+        <div class="sidebar">
+          <div class="category-title">Filter by Price</div>
+          <div class="filter-list">
+            <label><input type="checkbox" checked> Rs. 20000-50000</label><br>
+            <label><input type="checkbox"> Rs. 50000-75000</label><br>
+            <label><input type="checkbox"> Rs. 75000-100000</label><br>
+            <label><input type="checkbox"> Rs. 100000-120000</label>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product Cards -->
+      <div class="col-md-9">
+        <div class="row g-4">
+          <!-- Product 1 -->
+          <div class="col-md-6">
+            <div class="card card-custom">
+              <img src="Images/istockphoto-1001117952-612x612.jpg" class="card-img-top" alt="Comfy Chair">
+              <div class="card-body text-center">
+                <h6 class="card-title fw-bold">Comfy Chair</h6>
+                <p>⭐⭐⭐⭐⭐</p>
+                <p>Rs. 50000</p>
+                <p>Essential Woodwork</p>
+                <button class="btn add-to-cart">ADD TO CART</button>
+              </div>
+            </div>
+          </div>
+          <!-- Product 2 -->
+          <div class="col-md-6">
+            <div class="card card-custom">
+              <img src="Images/istockphoto-1409199216-612x612.jpg" class="card-img-top" alt="Bed">
+              <div class="card-body text-center">
+                <h6 class="card-title fw-bold">Bed</h6>
+                <p>⭐⭐⭐⭐⭐</p>
+                <p>Rs. 20000</p>
+                <p>Essential Woodwork</p>
+                <button class="btn add-to-cart">ADD TO CART</button>
+              </div>
+            </div>
+          </div>
+          <!-- More products can follow the same structure -->
+           <!-- Product 3 -->
+          <div class="col-md-6">
+            <div class="card card-custom">
+              <img src="Images/istockphoto-1294346646-612x612.jpg" class="card-img-top" alt="Comfy Chair">
+              <div class="card-body text-center">
+                <h6 class="card-title fw-bold">Comfy Chair</h6>
+                <p>⭐⭐⭐⭐⭐</p>
+                <p>Rs. 50000</p>
+                <p>Essential Woodwork</p>
+                <button class="btn add-to-cart">ADD TO CART</button>
+              </div>
+            </div>
+          </div>
+          <!-- Product 4 -->
+          <div class="col-md-6">
+            <div class="card card-custom">
+              <img src="Images/istockphoto-2001891744-612x612.jpg" class="card-img-top" alt="Bed">
+              <div class="card-body text-center">
+                <h6 class="card-title fw-bold">Bed</h6>
+                <p>⭐⭐⭐⭐⭐</p>
+                <p>Rs. 20000</p>
+                <p>Essential Woodwork</p>
+                <button class="btn add-to-cart">ADD TO CART</button>
+              </div>
+            </div>
+          </div>
+          <!-- Product 5 -->
+          <div class="col-md-6">
+            <div class="card card-custom">
+              <img src="Images/istockphoto-1409199216-612x612.jpg" class="card-img-top" alt="Comfy Chair">
+              <div class="card-body text-center">
+                <h6 class="card-title fw-bold">Comfy Chair</h6>
+                <p>⭐⭐⭐⭐⭐</p>
+                <p>Rs. 50000</p>
+                <p>Essential Woodwork</p>
+                <button class="btn add-to-cart">ADD TO CART</button>
+              </div>
+            </div>
+          </div>
+          <!-- Product 6 -->
+          <div class="col-md-6">
+            <div class="card card-custom">
+              <img src="Images/istockphoto-1294346646-612x612.jpg" class="card-img-top" alt="Bed">
+              <div class="card-body text-center">
+                <h6 class="card-title fw-bold">Bed</h6>
+                <p>⭐⭐⭐⭐⭐</p>
+                <p>Rs. 20000</p>
+                <p>Essential Woodwork</p>
+                <button class="btn add-to-cart">ADD TO CART</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <br><br>
+
+  <footer class="footer py-5">
+  <div class="container">
+    <div class="row mb-4">
+      <div class="col-md-3">
+        <img src="Images/logo.png" alt="Edgecraft Logo" class="mb-2" style="width: 40px;">
+        <h5 class="fw-bold mb-0">EDGECRAFT</h5>
+        <p>2025 Edgecraft Limited</p>
+      </div>
+
+      <div class="col-md-2">
+        <h6 class="fw-bold">Company</h6>
+        <ul class="list-unstyled">
+          <li><a href="#">About us</a></li>
+          <li><a href="#">Edgecraft corporate</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Team</a></li>
+        </ul>
+      </div>
+
+      <div class="col-md-2">
+        <h6 class="fw-bold">Contact us</h6>
+        <ul class="list-unstyled">
+          <li><a href="#">Help & Support</a></li>
+          <li><a href="#">Partner with us</a></li>
+          <li><a href="#">Ride with us</a></li>
+        </ul>
+      </div>
+
+      <div class="col-md-2">
+        <h6 class="fw-bold">Available in</h6>
+        <ul class="list-unstyled">
+          <li><a href="#">Coimbatore</a></li>
+          <li><a href="#">Bengaluru</a></li>
+          <li><a href="#">Chennai</a></li>
+          <li><a href="#">Kolkata</a></li>
+        </ul>
+      </div>
+
+      <div class="col-md-2">
+        <h6 class="fw-bold">Legal</h6>
+        <ul class="list-unstyled">
+          <li><a href="#">Terms & Conditions</a></li>
+          <li><a href="#">Cookie policy</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+
+      <div class="col-md-1">
+        <h6 class="fw-bold">Info</h6>
+        <ul class="list-unstyled">
+          <li><a href="#">Location</a></li>
+          <li><a href="#">Email</a></li>
+          <li class="d-flex gap-2 mt-1">
+            <a href="#"><i class="bi bi-instagram"></i></a>
+            <a href="#"><i class="bi bi-facebook"></i></a>
+            <a href="#"><i class="bi bi-whatsapp"></i></a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="text-center">
+      <p class="mb-2 fw-medium">For better experience, download the app now</p>
+      <a href="#"><img src="Images/badge-google-play.webp" alt="Google Play" style="height: 40px;"></a>
+      <a href="#"><img src="Images/download-app store.png" alt="App Store" style="height: 100px;"></a>
+    </div>
+  </div>
+</footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
